@@ -1,5 +1,25 @@
 # Clients interview 
-![](https://github.com/Anukrat/engineering-exploration-/blob/master/Screenshot%20(11).png)
+
+
+
+|S.no.|Question|Answer|O|C|F|
+|:----|--------|------|-|-|-|
+|1.|What is the typical usage of the  machine?|It should be able to fold dhoti|●| 		
+|2.|What materials are used ?|Materials should be covered by soft material.| |●| |	
+|3.|What safety considerations do you have?|Machine should not have sharp edges|●| | |		
+|4.|What is your Budget ?Machine should be around |5000rs| |●| |	
+|5.|Do you want to use it for household purpose?|No, only for commercial purpose| | | | 			
+|6.|What is the dimensions of the machine ?|It should have dimensions 23”x 23”| |●| |	
+|7.|Do you want a machine to fold the clothes or roll the clothes ?|Fold the clothes.| | |●|
+|8.|Do you want it for domestic or commercial purpose? |For commercial use.| | | |			
+|9.|Do you want the machine to pack the clothes?|It should have the function of packing.| | |●|
+|10.|Should the machine be automated or manual?|Semi – automated| | |●|
+|11.|How much does a machine should weigh?|Around 4 - 5 kg| |●| |	
+|12.|How many clothes machine should fold at once?|One cloth| | | |			
+|13.|Do want the machine to be portable or static ?|Should be static.|●| | |		
+|14.|Should the machine works on backup power or direct power ?|On direct power| | | |
+ 			
+
 		
 ## Pcc chart
 
