@@ -39,4 +39,8 @@ There are many existing solutions . On the same idea there are many companies wo
 
 (http://www.chiossiecavazzuti.com/en/products/speedy_t_2005)
 
+2.Foldimate :- The foldimate is slightly larger than a standard washing machine . Machine which consists series of rollers and arms moves in all directions  to straighten and fold it .
+
+![Foldimate Machine](https://res.cloudinary.com/foldimate/image/upload/v1514475254/machine1_nkz7h9.jpg)
+
 
