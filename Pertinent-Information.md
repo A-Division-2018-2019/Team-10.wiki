@@ -42,7 +42,9 @@ There are many existing solutions . On the same idea there are many companies wo
 2.Foldimate :- The foldimate is slightly larger than a standard washing machine . Machine which consists series of rollers and arms moves in all directions  to straighten and fold it .
 
 ![Foldimate Machine](https://res.cloudinary.com/foldimate/image/upload/v1514475254/machine1_nkz7h9.jpg)
+
 ( For more information follow the link given below)
+
  https://foldimate.com/
 
 
@@ -50,5 +52,18 @@ There are many existing solutions . On the same idea there are many companies wo
 
 
 ![Automatic Folding Machine](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/0d51289e675f99c2c28a8111db316ec6/large.jpg)
+
+ ( Follow the link for more information) 
+ https://youtu.be/vkcJy7h9Dm)
+
+ https://courses.engr.illinois.edu/ece445/getfile.asp?id=9404
+
+
+4. Flip fold :- It is the manual device which is used to fold the clothes . It is consist of four flaps which is inter connected to each other and are arranged in such a way that it folds the t-shirts .
+ 
+![Flip Flop Folding](https://i.ytimg.com/vi/lzSFUmceitE/maxresdefault.jpg)
+
+
+
 
 
