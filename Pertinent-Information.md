@@ -35,3 +35,8 @@ There are many existing solutions . On the same idea there are many companies wo
 1.SPEEDY – T :- The speedy – t is a folding and semi automatic packaging machine . indispensable for the fast and uniform folding of T-shirts . It makes it possible to suit to fold the required size in few seconds 
 ![Speedy-T Machine](http://www.chiossiecavazzuti.com/wp-content/uploads/2014/07/folding-bagging-machine-speedy-t.jpg) 
 
+(For more information follow the link below )
+
+(http://www.chiossiecavazzuti.com/en/products/speedy_t_2005)
+
+
