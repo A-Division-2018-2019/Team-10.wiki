@@ -53,7 +53,8 @@ There are many existing solutions . On the same idea there are many companies wo
 
 ![Automatic Folding Machine](https://d2t1xqejof9utc.cloudfront.net/screenshots/pics/0d51289e675f99c2c28a8111db316ec6/large.jpg)
 
- ( Follow the link for more information) 
+ ( Follow the link for more information)
+ 
  https://youtu.be/vkcJy7h9Dm)
 
  https://courses.engr.illinois.edu/ece445/getfile.asp?id=9404
@@ -62,6 +63,62 @@ There are many existing solutions . On the same idea there are many companies wo
 4. Flip fold :- It is the manual device which is used to fold the clothes . It is consist of four flaps which is inter connected to each other and are arranged in such a way that it folds the t-shirts .
  
 ![Flip Flop Folding](https://i.ytimg.com/vi/lzSFUmceitE/maxresdefault.jpg)
+
+(Check out the link for more information)
+
+https://www.flipfold.com/FlipFold-Adult-p/flip-fold-adult-shirt-folder.htm
+
+Components :-
+
+1.Folding flaps
+
+2.Motors                                           
+
+3.Pir controller 
+
+4.Gears ( small , large)
+ 
+5.Led 
+
+6.Electronic components 
+
+7.Screws and fasteners 
+
+8.Shafts 
+
+9.Crank attachment 
+
+10.Case bottom and top 
+
+
+![](http://hiolly.co/wp-content/uploads/2018/06/decorative-nuts-and-bolts-nuts-and-bolts-vector-set.jpg)
+
+
+COMPONENTS AND THEIR MECHANISM:-
+
+|Sl no.|Components used|Mechanism and working principle|
+|-----:|---------------|-------------------------------|
+|1.|Folding flaps|By the use of the motor they will fold the clothes in appropriate pattern.| 
+|2.|Motors|They will control the flaps.|
+|3.|PIR Controller|Used to detect proximity of the user.|
+|4.|Gears|Gears are the main component of the machine which helps in functioning.| 
+|5.|LED|They are responsible for cloth detection.| 
+|6.|Electronic components|It will indicate whether the machine is working or not.Electronic items like breadboard , circuits where the controller and sensors should be situated.| 
+|7.|Screws and fasteners|They help to hold the parts of the machine.|
+|8.|Shafts| They play major role in rolling the gears.|
+|9.|Crank attachment|It plays major role in controlling.|
+|10.|Case bottom and top|They are the parts of the system.|
+
+
+Observations :- 
+
+1)Especially in festive season , we have seen a lot of crowd in the market . There is an extra load on clothes market where the shopkeeper is unable to entertain all the customers .
+
+![](https://www.tripsavvy.com/thmb/unRGZLMZkLkIpXQBnWPBqCE-YhY=/2121x1414/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-469226751-589d65cd5f9b58819cff9101.jpg)
+
+
+
+
 
 
 
