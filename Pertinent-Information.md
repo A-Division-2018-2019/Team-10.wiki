@@ -21,6 +21,17 @@ It is generally seen during festivals and special occasions that all the clothin
 
 Introduction :-
 
-As we have seen , in the festive season the market is full on crowded and a lot more burden on the shop , especially in the clothes shop . Since there is a crowd in the shop , the shopkeeper find its difficult to entertain all the customers . As we all know cloth folding is always a tedious work  because of which it consumes extra time which results in bad feedback of the customers . The t-shirt is chosen as the test focus and the project is conducted based on t-shirt flow shown as below.  
-![T-shirt folding pattern](https://i.ytimg.com/vi/ZQgD34hnexw/maxresdefault.jpg)
+As we have seen , in the festive season the market is full on crowded and a lot more burden on the shop , especially in the clothes shop . Since there is a crowd in the shop , the shopkeeper find its difficult to entertain all the customers . As we all know cloth folding is always a tedious work  because of which it consumes extra time which results in bad feedback of the customers . The t-shirt is chosen as the test focus and the project is conducted based on t-shirt flow shown as below. 
+ 
+![Folding Pattern Of T-Shirt](https://i.ytimg.com/vi/ZQgD34hnexw/maxresdefault.jpg)
+Figure shows the idea on how the t-shirt folding machine will fold t-shirt ;  The white dotted lines are the parts where the machine will fold the t-shirt and lastly becoming the one near the right . This idea is presented as an aid for people to speed up the folding process and proceeding with other .
+
+Existing solutions:-
+
+There are many existing solutions . On the same idea there are many companies working on it and have engineered the machine which solve this problem .
+
+ The machines are as follows -
+
+1.SPEEDY – T :- The speedy – t is a folding and semi automatic packaging machine . indispensable for the fast and uniform folding of T-shirts . It makes it possible to suit to fold the required size in few seconds 
+![Speedy-T Machine](http://www.chiossiecavazzuti.com/wp-content/uploads/2014/07/folding-bagging-machine-speedy-t.jpg) 
 
