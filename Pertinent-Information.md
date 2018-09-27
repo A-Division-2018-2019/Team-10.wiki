@@ -114,7 +114,62 @@ Observations :-
 
 1)Especially in festive season , we have seen a lot of crowd in the market . There is an extra load on clothes market where the shopkeeper is unable to entertain all the customers .
 
+
 ![](https://www.tripsavvy.com/thmb/unRGZLMZkLkIpXQBnWPBqCE-YhY=/2121x1414/filters:no_upscale():max_bytes(150000):strip_icc()/GettyImages-469226751-589d65cd5f9b58819cff9101.jpg)
+
+2) In clothing shop there are numerous number of customers . where which the shop owner and the employees finds difficult to organize the clothes .
+
+
+![](https://www.treebo.com/blog/wp-content/uploads/2018/04/Shoppers-at-the-Paharganj-Bazaar-.jpg)
+
+3)The main thing which we have seen is that the most time taking part of shoping is to billing part and packing part .
+
+4)In the hustle bustle of the customers sometimes clothes are shattered here and there. So the employees finds it difficult to locate the clothes .
+
+5)There are many shops in which there are less numbers of employees which result in the chaos and sometimes customers left the shop because of the chaos in the shop.
+
+
+COST TABLE :-
+
+|SL.NO|Equipment list |Source link|Cost|
+|----:|---------------|-----------|----|
+|01.|Folding flaps|Amazon|200|
+|02.|Motors|Amazon|1000|
+|03.|PIR Controller|Machine shop|1300|
+|04.|Gears|Machine shop|700|
+|05.|LED|Amazon|50|
+|06.|Electronic components|Machine shop|950|
+|07.|Screws and fasteners|Machine shop|200|
+|08.|Shafts|Machine shop|200|
+|09.|Crank attachment|Machine shop|200|
+|10.|Case bottom and top|Amazon|200|
+|   |TOTAL|	|5000|
+
+
+
+Bibliography :-
+
+AUTHORS :--
+
+1)Selker,
+2)Ted,
+3)Gal Rozov.
+4)Warren,
+5) James M.Device  
+
+RELEATED LINKS:-
+
+1.	https://courses.engr.illinois.edu/ece445/getfile.asp?id=9404
+2.	https://foldimate.com/
+3.	https://openscholarship.wustl.edu/cgi/viewcontent.cgi?article=1089&context...
+4.	https://www.ijcaonline.org/archives/volume162/.../mahajan-2017-ijca-913344.pdf by MP Mahajan - ‎Related articles
+5.	www.ijtre.com/images/scripts/20150207115.pdf
+6.	https://www.youtube.com/watch?v=nq3-P88ogdA
+7.	https://www.google.co.in/search?q=speedy+-+t&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj8_ZWb44rdAhWLeysKHdPDCWoQ_AUICigB&biw=1396&bih=646#imgrc=p6PDUBqckvHtnM:
+8.	https://www.google.co.in/search?biw=1396&bih=646&tbm=isch&sa=1&ei=5aSCW6KbK4H_9QOj5rLADg&q=foldimate&oq=foldimate&gs_l=img.3..0l10.3660072.3671022.0.3671369.23.17.0.0.0.0.527.1922.2-2j1j1j1.5.0....0...1c.1.64.img..18.5.1920...0i30k1j0i67k1j0i10k1.0.x_BAWQxVvkw#imgrc=H6uFhUyUACDXmM
+9.	 https://youtu.be/OTIuf46fZ0g
+
+
 
 
 
