@@ -13,12 +13,35 @@
 
  System Interaction:-
 
-| |Interaction| | |
+| |Interaction|S2|S3|
 |-|:----------|-|-|
-| |Data| | |
-| |Material| | |
-| |Energy| | |
-| |Spatial| | |
+| |Data|:heavy_check_mark: |:x: |
+|S1 |Material|:heavy_check_mark: |:heavy_check_mark: |
+| |Energy|:heavy_check_mark: |:x: |
+| |Spatial|:heavy_check_mark: |:x: |
+
+
+Table 1
+
+| |Interaction|S1|S3 |
+|-|:----------|-|-|
+| |Data|:heavy_check_mark: |:heavy_check_mark: |
+|S2 |Material|:heavy_check_mark: |:heavy_check_mark: |
+| |Energy|:x: |:x: |
+| |Spatial|:heavy_check_mark: |:heavy_check_mark: |
+
+
+Table 2
+
+| |Interaction|S1|S2 |
+|-|:----------|-|-|
+| |Data|:x:|:x:|
+|S3|Material|:x:|:heavy_check_mark: |
+| |Energy|:heavy_check_mark: |:heavy_check_mark: |
+| |Spatial|:x:|:heavy_check_mark: |
+
+
+
 
 
 
