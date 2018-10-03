@@ -8,7 +8,9 @@
 |-|:-----------|
 |S1|Receiving dhoti by the means|
 |S2|Rolling dhoti by roller|
-|S3|Packing and Dispense of material|
+|S3|Packing|
+|S4|Dispense of material|
+
 
 
  System Interaction:-
@@ -39,6 +41,20 @@ Table 2
 |S3|Material|:x:|:heavy_check_mark: |
 | |Energy|:heavy_check_mark: |:heavy_check_mark: |
 | |Spatial|:x:|:heavy_check_mark: |
+
+Table 3
+
+| |Interaction|S1|S2 |
+|-|:----------|-|-|
+| |Data|:x:|:x:|
+|S4|Material|:heavy_check_mark:|:heavy_check_mark:|
+| |Energy|:x:|:x:|
+| |Spatial|:x:|:heavy_check_mark:|
+
+Table of Justification
+
+
+
 
 
 
