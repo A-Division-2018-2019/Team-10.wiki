@@ -2,7 +2,7 @@
  “Design a Machine that should be able to roll the cloth (small sized dhoti) neatly in lesser time which should be user friendly and should not weigh over 4 kg and should acquire less space . In addition , machine should be able to pack the cloth which can reduce the extra work load of the employees .The cost of the machine should not exceed 4000 Rs .”
 
 ## Use case diagram :- 
-![](https://github.com/Anukrat/engineering-exploration-/blob/master/Screenshot%20(5).png)
+![screenshot 18](https://user-images.githubusercontent.com/42434354/48686950-e57c4e80-ebe4-11e8-8c3d-7c3d09ee9c41.png)
 ## User and system interaction:-
 |User|System|
 |:---|------|
