@@ -32,8 +32,8 @@
 
 Objectives-
    1.	   It should be user friendly 
-   2.	   It should fold the clothes in less time
-   3.      It should be automated
+   2.	   It should roll the clothes in less time
+   
         
  
 
@@ -42,20 +42,20 @@ Machine should be user friendly and it should be able to fold the clothes in les
 
 
 Constraints-
-1.        Weight of the machine must be less than 10 kg 
+1.        Weight of the machine must be less than 5 kg 
 2.        Garments size is 24.2 x 17.2 x 3 cm (dhoti) . .
-3.        It should cost less than 5000.
+3.        It should cost less than 4000.
 4.        It should be portable so that it could be shifted easily.
 
 
 Problem definition 1.2 :-
- The machine should not exceed 4 kg in weight which should cost less than 5000Rs.It must be portable so that it can shifted easily.
+ The machine should not exceed 4 kg in weight which should cost less than 4000Rs.It must be portable so that it can shifted easily.
 
 Functions-
 
          1.	 The machine should be adjustable according to size of cloth.
 
-         2.	 Based on the adjustment function it should be able to fold the clothes appropriately.
+         2.	 Based on the adjustment function it should be able to roll the clothes appropriately.
 
          3.	 The machine should be able to pack the clothes. 
 
