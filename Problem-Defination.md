@@ -4,7 +4,7 @@
 
 |S.no.|Question|Answer|O|C|F|
 |:----|--------|------|-|-|-|
-|1.|What is the typical usage of the  machine?|It should be able to fold dhoti|●| 		
+|1.|What is the typical usage of the  machine?|It should be able to roll dhoti|●| 		
 |2.|What materials are used ?|Materials should be covered by soft material.| |●| |	
 |3.|What safety considerations do you have?|Machine should not have sharp edges|●| | |		
 |4.|What is your Budget ?Machine should be around |5000rs| |●| |	
@@ -38,7 +38,7 @@ Objectives-
  
 
 Problem definition 1.1 :-
-Machine should be user friendly and it should be able to fold the clothes in less time and also it should be automated. The  
+Machine should be user friendly and it should be able to roll the clothes in less time and also it should be automated.  
 
 
 Constraints-
@@ -60,4 +60,4 @@ Functions-
          3.	 The machine should be able to pack the clothes. 
 
 Problem Definition 1.3 :- 
-“Design a Machine that should be user friendly, able to fold the cloth (dhoti) neatly in lesser time and automated, and should acquire less space . The machine should be adjustable to size of cloth. The machine should be able to pack the cloth which can reduce the extra workload of the employees . The cost of the machine should not exceed 5000 rupees and  also it should not weigh over 4 kg ”
+“Design a Machine that should be user friendly, able to roll the cloth (dhoti) neatly in lesser time and automated, and should acquire less space . The machine should be adjustable to size of cloth. The machine should be able to pack the cloth which can reduce the extra workload of the employees . The cost of the machine should not exceed 4000 rupees and  also it should not weigh over 4 kg ”
