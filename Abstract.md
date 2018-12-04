@@ -1,0 +1,3 @@
+# RAPPAT ROLLERVA
+
+Rolling clothes is an important task for putting laundry away.By folding the clothes properly it helps to keep creases away which is the only solution of systematic way of folding clothes.There are many solutions to over come these problem like electronic machines such as Speedy-T,Foldimate,Flipfold etc. which reduces the human work mean while these machines consume lot of electricity  with more space which expensive too.To over come these problems we have introduced the machine named Rappat Rollerva which as unique feature of rolling dhoti and packing which consumes less area and electricity which is low cost and portable to.
