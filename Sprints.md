@@ -23,6 +23,8 @@ BASE
 |4.|nuts and bolts|12|---|
 
 ## Sprint 1 
+![whatsapp image 2018-12-04 at 3 09 16 pm](https://user-images.githubusercontent.com/42428706/49433075-22e0fe80-f7d7-11e8-96f7-257a4601ebfe.jpeg)
+
 
 
 
