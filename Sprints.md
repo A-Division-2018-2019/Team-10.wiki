@@ -25,6 +25,12 @@ BASE
 ## Sprint 1 
 ![whatsapp image 2018-12-04 at 3 09 16 pm](https://user-images.githubusercontent.com/42428706/49433075-22e0fe80-f7d7-11e8-96f7-257a4601ebfe.jpeg)
 
+# Sprint-2:-
+## Rolling mechanism
+As the framework is ready , next we have installed two motors and on that motors we have fixed two rollers . One roller is the main roller on which dhoti is going to be rolled .and the second roller will be acting as supporting roller . 
+## Flowchart 
+
+
 
 
 
