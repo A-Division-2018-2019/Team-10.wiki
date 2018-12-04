@@ -1,7 +1,7 @@
 # Sprint-01:-
-# BUILDING BODY FRAME
+## BUILDING BODY FRAME
 
-Based on selected concept in sprint one we built the body of the model which consists of two side walls and a base with respect to its dimensions.
+Based on selected concept in sprint one we built the body of the model which consists of two side walls and a base with respect to its dimensions.Also we attached roller to support the framework.
 
 SIDE WALL
 
@@ -13,10 +13,16 @@ BASE
 ![base](https://user-images.githubusercontent.com/42428706/49431585-e069f280-f7d3-11e8-9562-dc0aa64bf340.jpg)
 
 
-BILL OF MATERIALS
+## BILL OF MATERIALS
 
+|S.no|Materials used|Quantity|Price|
+|:---|--------------|--------|-----|
+|1.|acrylic sheet|3x4 |1320|
+|2.|steel rods|120 cm|100|
+|3.|L clamps|4|--|
+|4.|nuts and bolts|12|---|
 
-|
+## Sprint 1 
 
 
 
