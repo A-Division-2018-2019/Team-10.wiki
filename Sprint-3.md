@@ -1,3 +1,6 @@
+# Flow chart 
+![flowchart 2](https://user-images.githubusercontent.com/42434354/49472114-9bc27380-f834-11e8-975a-92357a08ceeb.jpg)
+
 # Circuit Diagram
 
 
