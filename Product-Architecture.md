@@ -51,7 +51,7 @@ Table 3
 | |Energy|:x:|:x:|
 | |Spatial|:x:|:heavy_check_mark:|
 
-Table of Justification
+
 
 
 
