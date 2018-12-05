@@ -1,3 +1,7 @@
+In sprint 3 we have a function of cutting a packed cover, so we have attached a blade to pully mechanism to cut  a cover .
+
+
+
 # Flow chart 
 ![flowchart 2](https://user-images.githubusercontent.com/42434354/49472114-9bc27380-f834-11e8-975a-92357a08ceeb.jpg)
 
